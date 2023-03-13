@@ -111,6 +111,9 @@ Er is nog veel te halen als het gaat om accessibility. Hier ben ik helaas nog ni
 
 Verder heb ik tests gedaan door klasgenoten naar mijn werk te laten kijken, hier zijn issues uitgekomen en deze heb ik zo veel mogelijk verwerkt in mijn project.
 
+<img width="781" alt="image" src="https://user-images.githubusercontent.com/112857190/224672077-b9bf3e5c-804b-4b24-a8d7-d443d625b17a.png">
+
+
 
 
 
